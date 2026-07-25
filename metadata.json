@@ -1,0 +1,6 @@
+{
+  "name": "Shakespeare Quotes & Literary Companion",
+  "description": "Explore authentic Shakespeare quotes with No Fear modern English translations, theatrical audio read-alouds, and deep literary context analysis across Tragedies, Comedies, Histories, and custom subjects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
